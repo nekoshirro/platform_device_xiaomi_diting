@@ -30,6 +30,9 @@ $(call inherit-product, frameworks/native/build/phone-xhdpi-6144-dalvik-heap.mk)
 # Inherit from the proprietary version
 $(call inherit-product, vendor/xiaomi/diting/diting-vendor.mk)
 
+# MiuiCamera
+$(call inherit-product-if-exists, device/xiaomi/miuicamera-diting/device.mk)
+
 # A/B
 AB_OTA_POSTINSTALL_CONFIG += \
     RUN_POSTINSTALL_system=true \
@@ -507,7 +510,6 @@ PRODUCT_COPY_FILES += \
 
 # Device Overlays
 PRODUCT_PACKAGES += \
-    ApertureResDiting \
     FrameworksResDiting \
     NfcResDiting \
     SettingsProviderResDiting \

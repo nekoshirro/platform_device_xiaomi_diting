@@ -7,6 +7,9 @@
 # Inherit from the proprietary version
 include vendor/xiaomi/diting/BoardConfigVendor.mk
 
+# MiuiCamera
+-include device/xiaomi/miuicamera-diting/BoardConfig.mk
+
 DEVICE_PATH := device/xiaomi/diting
 
 # A/B
