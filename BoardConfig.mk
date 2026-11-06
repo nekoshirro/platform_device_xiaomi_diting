@@ -204,6 +204,7 @@ $(foreach sku, $(call to-upper, $(DEVICE_MANIFEST_SKUS)), \
     $(eval DEVICE_MANIFEST_$(sku)_FILES := \
         $(DEVICE_PATH)/vintf/manifest.xml \
         $(DEVICE_PATH)/vintf/manifest_xiaomi.xml \
+        $(DEVICE_PATH)/vintf/manifest_keymint_rkp.xml \
         $(DEVICE_PATH)/vintf/vendor.dolby.media.c2.xml \
         $(DEVICE_PATH)/vintf/vendor.dolby.hardware.dms@2.0-service.xml \
         $(if $(TARGET_NFC_SUPPORTED_SKUS),$(DEVICE_PATH)/vintf/manifest_no_nfc.xml,) \
@@ -216,6 +217,7 @@ $(foreach nfc_sku, $(call to-upper, $(TARGET_NFC_SUPPORTED_SKUS)), \
 endif
 
 DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += \
+    $(DEVICE_PATH)/duck-rkp/compatibility_matrix.xml \
     $(DEVICE_PATH)/vintf/dolby_framework_matrix.xml \
     hardware/qcom-caf/common/vendor_framework_compatibility_matrix.xml \
     hardware/xiaomi/vintf/xiaomi_framework_compatibility_matrix.xml
