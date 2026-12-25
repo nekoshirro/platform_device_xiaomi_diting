@@ -162,3 +162,11 @@ on property:persist.vendor.ssr.restart_level=ALL_ENABLE
 # Disable WLAN SSR recovery
 on property:persist.vendor.ssr.restart_level=ALL_DISABLE
     write /sys/kernel/cnss/recovery 0
+
+on property:sys.boot_completed=1
+    chown system system /sys/class/qcom-battery/input_suspend
+    chmod 0664 /sys/class/qcom-battery/input_suspend
+    chown system system /sys/class/qcom-battery/night_charging
+    chmod 0664 /sys/class/qcom-battery/night_charging
+    chown system system /sys/class/qcom-battery/fastcharge_mode
+    chmod 0664 /sys/class/qcom-battery/fastcharge_mode
