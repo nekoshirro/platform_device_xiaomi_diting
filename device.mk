@@ -542,3 +542,11 @@ PRODUCT_COPY_FILES += \
 # Vibrator (diting)
 $(call soong_config_set,qti_vibrator,effect_lib,libqtivibratoreffect.xiaomi)
 $(call soong_config_set_bool,qti_vibrator,use_effect_stream,true)
+# Offline charger (stock Xiaomi HyperOS animation)
+WITH_CUSTOM_CHARGER := false
+PRODUCT_PACKAGES += \
+    diting_charger_animation \
+    diting_charger_animation_vendor
+
+# Remove Packages
+PRODUCT_PACKAGES += \
