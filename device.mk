@@ -550,3 +550,4 @@ PRODUCT_PACKAGES += \
 
 # Remove Packages
 PRODUCT_PACKAGES += \
+    RemovePackagesDiting
