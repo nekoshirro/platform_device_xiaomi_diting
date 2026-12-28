@@ -6,4 +6,6 @@
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <!-- Doze: does this device support STATE_DOZE?  -->
     <bool name="doze_display_state_supported">true</bool>
+    <bool name="config_show4GForLTE">true</bool>
+    <bool name="config_show4GPlus">true</bool>
 </resources>
