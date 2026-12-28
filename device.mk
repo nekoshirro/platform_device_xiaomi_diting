@@ -1,3 +1,5 @@
+-include vendor/private/keys/keys.mk
+
 #
 # Copyright (C) 2020-2025 The LineageOS Project
 #
