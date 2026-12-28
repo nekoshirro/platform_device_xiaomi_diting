@@ -246,3 +246,6 @@ persist.vendor.sys.fp.fod.size.width_height=228,228
 
 # System properties
 ro.product.property_source_order=odm,vendor,product,system_ext,system
+
+# Disable Xiaomi collision detector telemetry
+persist.vendor.sensors.enable.collision_detector=false
